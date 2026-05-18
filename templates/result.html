@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Prediction Result</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Prediction Result</h1>
+
+    <div class="result-box">
+
+        Estimated House Price:
+
+        <br><br>
+
+        ₹ {{ prediction }}
+
+    </div>
+
+    <br>
+
+    <a href="/">
+
+        <button>
+            Predict Again
+        </button>
+
+    </a>
+
+</div>
+
+</body>
+</html>

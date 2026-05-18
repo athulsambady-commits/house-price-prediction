@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>House Price Prediction</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>House Price Prediction</h1>
+
+    <form action="/predict" method="POST">
+
+        {% for field in fields %}
+
+        <div class="input-group">
+
+            <label>{{ field.label }}</label>
+
+            <input
+                type="number"
+                step="any"
+                name="{{ field.name }}"
+                required>
+
+        </div>
+
+        {% endfor %}
+
+        <button type="submit">
+            Predict Price
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
